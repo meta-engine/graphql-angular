@@ -2,6 +2,16 @@
 
 All notable changes to `@metaengine/graphql-angular` will be documented in this file.
 
+## [1.1.0] - 2026-06-25
+
+### Features
+
+- **`--service-decorator [scope]`** — emit Angular 22's `@Service()` decorator instead of `@Injectable`. `@Service()` is shorthand for `@Injectable({ providedIn: 'root' })` (root-provided singleton); it auto-enables `inject()`-based DI and supersedes `--provided-in`. Pass `component-scoped` for `@Service({ autoProvided: false })`, registered manually in a component/route `providers` array. Generated code imports it as `NgService` to avoid name collisions. Requires Angular 22+.
+
+  ```bash
+  npx @metaengine/graphql-angular schema.graphql ./src/app/api --service-decorator
+  ```
+
 ## [1.0.0] - 2026-06-09
 
 Initial public release.
