@@ -48,6 +48,12 @@ Typed queries, mutations & subscriptions with native Angular dependency injectio
 
 ---
 
+## Upgrading to 2.0.0
+
+Check nullable rows and elements independently. Use `undefined` for a server default and `null` to clear a nullable variable.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 ```bash

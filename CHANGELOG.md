@@ -2,6 +2,14 @@
 
 All notable changes to `@metaengine/graphql-angular` will be documented in this file.
 
+## [2.0.0]
+
+Generated Angular services retain nullability at each list level and let the server apply omitted defaults.
+
+**Migration** Check nullable rows and elements independently. Use `undefined` for a server default and `null` to clear a nullable variable.
+
+[Generator 2.0.0](https://www.nuget.org/packages/MetaEngine.TypeScript.GraphQL.Angular/2.0.0)
+
 ## [1.1.1] - 2026-12-01
 
 Maintenance release. Updated package publishing metadata. No changes to the CLI or generated output.
